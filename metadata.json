@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Remix: Kalkulator \u0026 Penukar Malaysia",
+  "description": "Kalkulator pinjaman perumahan/kereta, zakat pendapatan/emas, KWSP, dan penukar unit tradisional Malaysia seperti kati, pikul, relong, gantang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
